@@ -8,8 +8,19 @@ Install Node.js 20+ and run `npm install`, then `npm start`. Open http://localho
 ## Features
 URL heuristic scoring, three risk levels, reasons, awareness content, session dashboard, keyword-based chatbot with optional Gemini integration.
 
-## Reconstruction notes
-Appendix A supplied the backend logic and chatbot knowledge base. PDF line wraps and duplicate validation were repaired; unused database and CORS imports removed. Gemini model is configurable. Appendix B inspired the newly written frontend. Dashboard counts are actual session scans, not the screenshot's sample figures. Database persistence and authentication are not implemented in the supplied backend and are not claimed here. The scanner does not visit URLs. Its allowlist, keyword rules and thresholds are educational heuristics, not verified threat intelligence; false positives and negatives are possible. The original API uses `Safe` and `Fake Site` labels, which are heuristic labels only. AI requests may send submitted text to Google. Do not enter sensitive information.
+## Implementation & Limitations
+
+PhishGuard is a cybersecurity application designed to identify potentially malicious URLs and promote phishing awareness through heuristic analysis and interactive security guidance.
+
+- Rule-based URL analysis with risk classification.
+- Identification of suspicious URL patterns and characteristics.
+- Session-based dashboard for monitoring scan statistics.
+- Interactive cybersecurity chatbot with optional Gemini integration.
+- URL analysis without directly accessing the target website.
+
+The current implementation uses heuristic detection, which may result in false positives or false negatives. Database persistence and user authentication are outside the current scope.
+
+PhishGuard is intended for educational and cybersecurity awareness purposes and should not be considered a replacement for dedicated threat intelligence solutions.
 
 ## API
 POST `/api/scan-url` with `{ "url": "https://example.com" }`; POST `/api/chatbot` with `{ "question": "What is phishing?" }`; GET `/api/awareness`.
