@@ -26,3 +26,28 @@ PhishGuard is intended for educational and cybersecurity awareness purposes and 
 
 ## API
 POST `/api/scan-url` with `{ "url": "https://example.com" }`; POST `/api/chatbot` with `{ "question": "What is phishing?" }`; GET `/api/awareness`.
+
+
+---
+
+## Application Screenshots
+
+Screenshots from the original PhishGuard project interface.
+
+### Home Interface
+![Home Interface](homepage.png)
+
+### Security Dashboard
+![Security Dashboard](dashboard.png)
+
+### Phishing URL Detection
+![URL Detection](link-detection.png)
+
+### Cybersecurity Awareness
+![Awareness Interface](awareness.png)
+
+### AI Security Assistant
+![AI Assistant](ai-assistant.png)
+
+### AI Assistant Interaction
+![AI Assistant Interaction](ai-assistant-detail.png)
