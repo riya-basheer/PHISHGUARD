@@ -1,6 +1,8 @@
 # PhishGuard | Phishing URL Detection and Awareness System
 
-Academic team mini project, reconstructed from the March 2026 report. Node.js/Express backend, HTML/CSS/JavaScript frontend, optional Gemini assistant.
+PhishGuard is a web-based cybersecurity application designed to detect potentially malicious URLs and enhance phishing awareness. It combines heuristic URL analysis, risk classification, an interactive dashboard, and a cybersecurity chatbot with optional Google Gemini integration.
+
+Built using Node.js, Express.js, HTML, CSS, and JavaScript.
 
 ## Run locally
 Install Node.js 20+ and run `npm install`, then `npm start`. Open http://localhost:5000. No API key is required for the built-in chatbot. For optional AI, copy `.env.example` to `.env` and configure a valid Gemini key and supported model. Never commit secrets.
